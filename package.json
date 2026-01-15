@@ -1,0 +1,26 @@
+{
+  "name": "hackathon2phase2",
+  "version": "1.0.0",
+  "description": "hackathon",
+  "keywords": [],
+  "homepage": "https://github.com/Ghufran021/Hackathon2phase2#readme",
+  "bugs": {
+    "url": "https://github.com/Ghufran021/Hackathon2phase2/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ghufran021/Hackathon2phase2.git"
+  },
+  "license": "ISC",
+  "author": "nextjs",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "framer-motion": "^12.26.2",
+    "lucide-react": "^0.562.0"
+  },
+  "devDependencies": {}
+}
